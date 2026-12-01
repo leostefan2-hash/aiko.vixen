@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aiko Vixen | AI Model</title>
 <meta name="description" content="Come talk to me, baby. Find me on Fanvue and Telegram.">
-<meta name="theme-color" content="#241019">
+<meta name="theme-color" content="#1e0814">
 <meta property="og:title" content="Aiko Vixen">
 <meta property="og:description" content="Come talk to me, baby 💋💦">
 <meta property="og:image" content="profile.jpg">
@@ -15,18 +15,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --burgundy: #241019;
-    --burgundy-2: #3a1a29;
-    --cherry: #f65382;
-    --champagne: #f5e3d8;
-    --green: #3ddc84;
+    --wine: #2a0c1c;
+    --plum: #4a1432;
+    --rose: #ff5c8a;
+    --peach: #ff8a5c;
+    --blush: #ffe3ea;
   }
   * { box-sizing: border-box; margin: 0; }
   html, body { min-height: 100%; }
   body {
     font-family: "Manrope", system-ui, sans-serif;
-    color: var(--champagne);
-    background: var(--burgundy);
+    color: var(--blush);
+    background: #1e0814;
     padding: max(36px, env(safe-area-inset-top)) 20px max(36px, env(safe-area-inset-bottom));
     display: flex; justify-content: center; align-items: center;
     min-height: 100vh; min-height: 100dvh;
@@ -35,91 +35,141 @@
   body::before {
     content: ""; position: fixed; inset: 0; z-index: -1;
     background:
-      radial-gradient(ellipse 70% 45% at 50% 18%, rgba(246,83,130,.10), transparent 70%),
-      linear-gradient(170deg, var(--burgundy) 0%, var(--burgundy-2) 55%, var(--burgundy) 100%);
+      linear-gradient(180deg, rgba(30,8,20,.74) 0%, rgba(30,8,20,.96) 70%),
+      url("background.jpg") center / cover no-repeat,
+      radial-gradient(circle at 30% 10%, var(--plum), var(--wine) 70%);
   }
   main { width: 100%; max-width: 420px; text-align: center; }
 
   .avatar-wrap {
     position: relative; width: 200px; height: 200px; margin: 0 auto 22px;
-    border-radius: 50%; padding: 3px;
-    background: conic-gradient(from 200deg, var(--cherry), var(--champagne), var(--cherry));
-    box-shadow: 0 18px 40px rgba(0,0,0,.45), 0 0 34px rgba(246,83,130,.25);
+    border-radius: 50%; padding: 4px;
+    background: conic-gradient(from 200deg, var(--rose), var(--peach), #ffd1dc, var(--rose));
+    box-shadow: 0 18px 40px rgba(0,0,0,.5), 0 0 40px rgba(255,92,138,.45);
+    animation: glow 4s ease-in-out infinite;
   }
   .avatar {
     display: block; width: 100%; height: 100%; border-radius: 50%;
-    object-fit: cover; border: 3px solid var(--burgundy);
+    object-fit: cover; border: 3px solid var(--wine);
   }
   .online {
-    position: absolute; right: 16px; bottom: 14px; width: 20px; height: 20px;
-    border-radius: 50%; background: var(--green); border: 4px solid var(--burgundy);
+    position: absolute; right: 16px; bottom: 14px; width: 22px; height: 22px;
+    border-radius: 50%; background: #3ddc84; border: 4px solid var(--wine);
+  }
+  @keyframes glow {
+    0%,100% { box-shadow: 0 18px 40px rgba(0,0,0,.5), 0 0 30px rgba(255,92,138,.35); }
+    50%     { box-shadow: 0 18px 40px rgba(0,0,0,.5), 0 0 55px rgba(255,92,138,.65); }
   }
 
-  h1 { font: italic 600 42px/1.1 "Fraunces", serif; letter-spacing: .01em; color: var(--champagne); }
-  .tagline { margin: 12px 0 34px; font: italic 600 23px/1.25 "Fraunces", serif; color: var(--cherry); }
+  h1 { font: italic 600 42px/1.1 "Fraunces", serif; letter-spacing: .01em; }
+  .badge {
+    display: inline-block; margin-top: 10px; padding: 4px 12px;
+    border: 1px solid rgba(255,227,234,.35); border-radius: 999px;
+    font-size: 12px; letter-spacing: .03em; color: var(--blush); opacity: .85;
+  }
+  .tagline { margin: 14px 0 32px; font: italic 600 25px/1.25 "Fraunces", serif; color: var(--rose); }
+  .bio { font-size: 15px; line-height: 1.6; opacity: .88; max-width: 32ch; margin: 0 auto 30px; }
 
   .links { display: grid; gap: 18px; }
   .links a {
-    position: relative; display: flex; align-items: center; gap: 16px;
-    padding: 16px 20px 16px 16px; border-radius: 18px; text-decoration: none;
-    text-align: left; transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    display: flex; align-items: center; gap: 14px;
+    padding: 14px 18px; border-radius: 18px; text-decoration: none; color: var(--blush);
+    background: rgba(255,227,234,.09); border: 1px solid rgba(255,227,234,.22);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
+    text-align: left;
   }
-  .links a:hover { transform: translateY(-2px); }
-  .links a:focus-visible { outline: 2px solid var(--champagne); outline-offset: 3px; }
-  .txt { flex: 1; display: flex; flex-direction: column; gap: 3px; }
-  .txt strong { font: italic 600 22px/1.15 "Fraunces", serif; }
-  .txt small { font-size: 13px; font-weight: 600; letter-spacing: .01em; opacity: .85; }
-  .arrow { font-size: 24px; opacity: .8; }
+  .links a:hover { transform: translateY(-2px); background: rgba(255,227,234,.16); }
+  .links a:focus-visible { outline: 3px solid var(--blush); outline-offset: 3px; }
+  .ic {
+    flex: none; width: 44px; height: 44px; border-radius: 12px;
+    display: grid; place-items: center;
+  }
+  .ic svg { width: 24px; height: 24px; }
+  .txt { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+  .txt strong { font-size: 17px; font-weight: 700; }
+  .txt small { font-size: 13px; opacity: .78; }
+  .arrow { font-size: 20px; opacity: .7; }
 
-  /* Fanvue – main CTA */
   .links a.primary {
-    margin-top: 10px; background: var(--cherry); color: var(--burgundy);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 12px 30px rgba(246,83,130,.28);
+    position: relative; margin-top: 10px; padding: 16px 20px 16px 16px; gap: 16px;
+    background: linear-gradient(135deg, var(--rose), var(--peach)); border: 0; color: var(--wine);
+    box-shadow: 0 10px 30px rgba(255,92,138,.4);
   }
-  .links a.primary:hover { box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 16px 36px rgba(246,83,130,.38); }
+  .links a.primary:hover { box-shadow: 0 14px 36px rgba(255,92,138,.55); }
   .fv {
-    flex: none; width: 52px; height: 52px; border-radius: 50%;
+    flex: none; position: relative; width: 54px; height: 54px; border-radius: 50%;
     display: grid; place-items: center;
     background: radial-gradient(circle at 35% 30%, #6ff0a0, #22c55e 70%);
-    border: 3px solid var(--burgundy);
-    font: 800 25px/1 "Manrope", sans-serif; color: var(--burgundy);
-    box-shadow: 0 0 0 4px rgba(245,227,216,.30), 0 0 14px rgba(61,220,132,.45);
-    animation: breathe 4s ease-in-out infinite;
+    border: 3px solid var(--wine);
+    font: 800 26px/1 "Manrope", sans-serif; color: var(--wine);
+    box-shadow: 0 0 0 5px rgba(255,227,234,.28), 0 0 22px rgba(61,220,132,.7);
+    animation: fvglow 2.6s ease-in-out infinite;
   }
+  @keyframes fvglow {
+    0%,100% { box-shadow: 0 0 0 5px rgba(255,227,234,.28), 0 0 16px rgba(61,220,132,.5); }
+    50%     { box-shadow: 0 0 0 7px rgba(255,227,234,.18), 0 0 30px rgba(61,220,132,.9); }
+  }
+  .primary .txt { gap: 3px; }
+  .primary .txt strong { font: italic 600 22px/1.15 "Fraunces", serif; }
+  .primary .txt small { font-size: 13px; font-weight: 600; opacity: .85; }
+  .primary .arrow { font-size: 26px; opacity: .85; }
   .deal {
-    position: absolute; top: -12px; right: 16px; transform: rotate(3deg);
+    position: absolute; top: -13px; right: 14px; transform: rotate(4deg);
     padding: 5px 12px; border-radius: 999px;
-    background: var(--champagne); color: var(--burgundy);
+    background: var(--blush); color: var(--wine);
     font: italic 600 14px/1 "Fraunces", serif; letter-spacing: .02em; white-space: nowrap;
-    box-shadow: 0 4px 12px rgba(0,0,0,.3);
+    box-shadow: 0 4px 12px rgba(42,12,28,.35);
   }
-
-  /* Telegram – secondary */
   .links a.tg {
-    color: var(--champagne);
-    background: linear-gradient(180deg, rgba(245,227,216,.08), rgba(245,227,216,.03));
-    border: 1px solid rgba(245,227,216,.22);
-    box-shadow: inset 0 1px 0 rgba(245,227,216,.12), 0 5px 0 #1a0b12, 0 12px 26px rgba(0,0,0,.35);
+    position: relative; padding: 16px 20px 16px 16px; gap: 16px; border: 0; color: #fff;
+    background: linear-gradient(135deg, #37bdf5, #1f8fd8 55%, #1670b8);
+    box-shadow:
+      inset 0 2px 0 rgba(255,255,255,.35),
+      inset 0 -3px 0 rgba(0,0,0,.18),
+      0 6px 0 #0f4f85,
+      0 14px 30px rgba(41,169,235,.45);
+    transition: transform .12s ease, box-shadow .12s ease;
   }
   .links a.tg:hover {
-    background: linear-gradient(180deg, rgba(245,227,216,.12), rgba(245,227,216,.05));
-    box-shadow: inset 0 1px 0 rgba(245,227,216,.15), 0 7px 0 #1a0b12, 0 16px 30px rgba(0,0,0,.4);
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #45c6fa, #2499e0 55%, #1877c2);
+    box-shadow:
+      inset 0 2px 0 rgba(255,255,255,.4),
+      inset 0 -3px 0 rgba(0,0,0,.18),
+      0 8px 0 #0f4f85,
+      0 18px 36px rgba(41,169,235,.6);
   }
-  .links a.tg:active { transform: translateY(4px); box-shadow: inset 0 1px 0 rgba(245,227,216,.12), 0 1px 0 #1a0b12, 0 6px 14px rgba(0,0,0,.3); }
+  .links a.tg:active {
+    transform: translateY(4px);
+    box-shadow:
+      inset 0 2px 0 rgba(255,255,255,.3),
+      inset 0 -2px 0 rgba(0,0,0,.18),
+      0 2px 0 #0f4f85,
+      0 6px 16px rgba(41,169,235,.4);
+  }
   .tgb {
-    flex: none; width: 52px; height: 52px; border-radius: 50%;
+    flex: none; width: 54px; height: 54px; border-radius: 50%;
     display: grid; place-items: center;
-    background: var(--champagne); color: var(--burgundy-2);
-    box-shadow: 0 0 0 4px rgba(245,227,216,.14);
+    background: radial-gradient(circle at 35% 30%, #ffffff, #dff3ff 70%);
+    border: 3px solid #0f4f85; color: #229ed9;
+    box-shadow: 0 0 0 5px rgba(255,255,255,.25), 0 0 22px rgba(255,255,255,.6);
+    animation: tgglow 2.6s ease-in-out infinite 1.3s;
   }
-  .tgb svg { width: 25px; height: 25px; margin-left: -2px; }
-
-  @keyframes breathe {
-    0%,100% { box-shadow: 0 0 0 4px rgba(245,227,216,.30), 0 0 10px rgba(61,220,132,.35); }
-    50%     { box-shadow: 0 0 0 4px rgba(245,227,216,.30), 0 0 18px rgba(61,220,132,.6); }
+  .tgb svg { width: 26px; height: 26px; margin-left: -2px; }
+  @keyframes tgglow {
+    0%,100% { box-shadow: 0 0 0 5px rgba(255,255,255,.25), 0 0 14px rgba(255,255,255,.45); }
+    50%     { box-shadow: 0 0 0 7px rgba(255,255,255,.15), 0 0 28px rgba(255,255,255,.85); }
   }
+  .tg .txt { gap: 3px; }
+  .tg .txt strong { font: italic 600 22px/1.15 "Fraunces", serif; text-shadow: 0 1px 2px rgba(0,0,0,.2); }
+  .tg .txt small { font-size: 13px; font-weight: 600; opacity: .9; }
+  .tg .arrow { font-size: 26px; opacity: .9; }
 
-  footer { margin-top: 34px; font-size: 12px; line-height: 1.6; color: var(--champagne); opacity: .5; }
+  .nw { white-space: nowrap; }
+  @media (max-width: 400px) { .txt strong { font-size: 19px !important; } }
+
+  footer { margin-top: 34px; font-size: 12px; line-height: 1.6; opacity: .6; }
 
   .fade { opacity: 0; transform: translateY(12px); animation: in .6s ease forwards; }
   .d1 { animation-delay: .05s } .d2 { animation-delay: .15s } .d3 { animation-delay: .25s }
@@ -128,7 +178,7 @@
 
   @media (prefers-reduced-motion: reduce) {
     .fade { animation: none; opacity: 1; transform: none; }
-    .fv { animation: none; }
+    .avatar-wrap, .fv, .tgb { animation: none; }
     .links a { transition: none; }
   }
 </style>
@@ -154,14 +204,14 @@
     <a class="primary fade d4" href="https://www.fanvue.com/aiko.vixen" target="_blank" rel="noopener">
       <span class="deal">30% OFF</span>
       <span class="fv" aria-hidden="true">F</span>
-      <span class="txt"><strong>Text me here baby 💦💋</strong><small>Fanvue · 30% off your subscription · 18+</small></span>
+      <span class="txt"><strong>Text me here baby <span class="nw">💦💋</span></strong><small>Fanvue · 30% off your subscription · 18+</small></span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="tg fade d5" href="https://t.me/+BMQUUohBoscxMjVk" target="_blank" rel="noopener">
       <span class="tgb" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1-1 .2-1.5l18.8-7.2c.9-.3 1.6.2 1.4 1.5z"/></svg>
       </span>
-      <span class="txt"><strong>Come talk to me babe 🍆🍑</strong><small>Telegram · Join my channel</small></span>
+      <span class="txt"><strong>Come talk to me babe <span class="nw">🍆🍑</span></strong><small>Telegram · Join my channel</small></span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>
   </nav>
