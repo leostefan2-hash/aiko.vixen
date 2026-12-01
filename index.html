@@ -70,7 +70,7 @@
   .tagline { margin: 14px 0 32px; font: italic 600 25px/1.25 "Fraunces", serif; color: var(--rose); }
   .bio { font-size: 15px; line-height: 1.6; opacity: .88; max-width: 32ch; margin: 0 auto 30px; }
 
-  .links { display: grid; gap: 14px; }
+  .links { display: grid; gap: 18px; }
   .links a {
     display: flex; align-items: center; gap: 14px;
     padding: 14px 18px; border-radius: 18px; text-decoration: none; color: var(--blush);
@@ -121,7 +121,50 @@
     font: italic 600 14px/1 "Fraunces", serif; letter-spacing: .02em; white-space: nowrap;
     box-shadow: 0 4px 12px rgba(42,12,28,.35);
   }
-  .tg .ic { background: #29a9eb; color: #fff; }
+  .links a.tg {
+    position: relative; padding: 16px 20px 16px 16px; gap: 16px; border: 0; color: #fff;
+    background: linear-gradient(135deg, #37bdf5, #1f8fd8 55%, #1670b8);
+    box-shadow:
+      inset 0 2px 0 rgba(255,255,255,.35),
+      inset 0 -3px 0 rgba(0,0,0,.18),
+      0 6px 0 #0f4f85,
+      0 14px 30px rgba(41,169,235,.45);
+    transition: transform .12s ease, box-shadow .12s ease;
+  }
+  .links a.tg:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #45c6fa, #2499e0 55%, #1877c2);
+    box-shadow:
+      inset 0 2px 0 rgba(255,255,255,.4),
+      inset 0 -3px 0 rgba(0,0,0,.18),
+      0 8px 0 #0f4f85,
+      0 18px 36px rgba(41,169,235,.6);
+  }
+  .links a.tg:active {
+    transform: translateY(4px);
+    box-shadow:
+      inset 0 2px 0 rgba(255,255,255,.3),
+      inset 0 -2px 0 rgba(0,0,0,.18),
+      0 2px 0 #0f4f85,
+      0 6px 16px rgba(41,169,235,.4);
+  }
+  .tgb {
+    flex: none; width: 54px; height: 54px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: radial-gradient(circle at 35% 30%, #ffffff, #dff3ff 70%);
+    border: 3px solid #0f4f85; color: #229ed9;
+    box-shadow: 0 0 0 5px rgba(255,255,255,.25), 0 0 22px rgba(255,255,255,.6);
+    animation: tgglow 2.6s ease-in-out infinite 1.3s;
+  }
+  .tgb svg { width: 26px; height: 26px; margin-left: -2px; }
+  @keyframes tgglow {
+    0%,100% { box-shadow: 0 0 0 5px rgba(255,255,255,.25), 0 0 14px rgba(255,255,255,.45); }
+    50%     { box-shadow: 0 0 0 7px rgba(255,255,255,.15), 0 0 28px rgba(255,255,255,.85); }
+  }
+  .tg .txt { gap: 3px; }
+  .tg .txt strong { font: italic 600 22px/1.15 "Fraunces", serif; text-shadow: 0 1px 2px rgba(0,0,0,.2); }
+  .tg .txt small { font-size: 13px; font-weight: 600; opacity: .9; }
+  .tg .arrow { font-size: 26px; opacity: .9; }
 
   footer { margin-top: 34px; font-size: 12px; line-height: 1.6; opacity: .6; }
 
@@ -132,7 +175,7 @@
 
   @media (prefers-reduced-motion: reduce) {
     .fade { animation: none; opacity: 1; transform: none; }
-    .avatar-wrap, .fv { animation: none; }
+    .avatar-wrap, .fv, .tgb { animation: none; }
     .links a { transition: none; }
   }
 </style>
@@ -162,10 +205,10 @@
       <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="tg fade d5" href="https://t.me/+BMQUUohBoscxMjVk" target="_blank" rel="noopener">
-      <span class="ic" aria-hidden="true">
+      <span class="tgb" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1-1 .2-1.5l18.8-7.2c.9-.3 1.6.2 1.4 1.5z"/></svg>
       </span>
-      <span class="txt"><strong>Telegram</strong><small>Join my channel</small></span>
+      <span class="txt"><strong>Come talk to me babe 🍆🍑</strong><small>Telegram · Join my channel</small></span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>
   </nav>
